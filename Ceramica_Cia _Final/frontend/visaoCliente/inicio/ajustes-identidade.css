@@ -1,0 +1,85 @@
+/* Ajustes da identidade visual da página inicial */
+:root {
+  --rosa: #c987aa;
+  --rosa-escuro: #75424e;
+  --rosa-claro: #f1ded8;
+  --fundo: #fbf7f1;
+  --texto: #604c4b;
+  --suave: #806c68;
+  --borda: #e8d4cc;
+  --branco: #fffdf9;
+}
+body { background: var(--fundo); color: var(--texto); }
+.faixa-promocional {
+  background: #f1e2dc;
+  color: #75424e;
+  font-weight: 600;
+  letter-spacing: .7px;
+}
+.cabecalho { background: #fffdf9; }
+.marca { color: #e086aa; font-size: 21px; letter-spacing: 1px; }
+.marca b { color: #e086aa; }
+.marca-icone { color: #e086aa; }
+.navegacao a { color: #e086aa; }
+.navegacao a:hover, .navegacao a.ativo { color: #d579b2; }
+.atalhos a {
+  border-color: #d9b9ae;
+  background: #fffdf9;
+  color: #75424e;
+}
+.atalhos a:hover { background: #f1e2dc; }
+.botao-carrinho b { background: #b87970; }
+.banner { background: #80615b; }
+.banner-sombra {
+  background: linear-gradient(90deg, rgba(48,35,34,.72) 0%, rgba(48,35,34,.42) 52%, rgba(48,35,34,.08) 100%);
+}
+.banner-sobretitulo { color: #ffb0db; }
+.banner h1 { color: #fffdf9; text-shadow: 0 2px 16px rgba(35,24,24,.18); }
+.banner h1 em { color: #e797c4; }
+.banner-descricao { color: #fffdf9; }
+.botao-principal {
+  background: #f8eee7;
+  color: #ed85a2;
+  border: 1px solid #e3b9aa;
+  border-radius: 8px;
+  box-shadow: 0 5px 16px rgba(44,27,29,.16);
+  font-weight: 700;
+  letter-spacing: .8px;
+  transition: background .2s, transform .2s;
+}
+.botao-principal:hover {
+  background: #ead4ca;
+  color: #ffb7e2;
+  transform: translateY(-2px);
+}
+.banner-seta { border-color: #fffdf9a8; background: #4c373733; }
+.indicador.ativo { background: #f8eee7; }
+.atalhos-categorias { background: #fffdf9; border-color: #ffdceb; }
+.atalhos-categorias span { background: #ffd2eb; color: #df7bb3; }
+.introducao h2, .vitrine h2, .sobre h2 { color: #75424e; }
+.sobretitulo { color: #e495ad; }
+.card-produto { border-color: #e8d4cc; background: #fffdf9; }
+.imagem-produto { background: #f7eee8; object-fit: contain; padding: 12px; }
+.preco-produto { color: #75424e; }
+.botao-ver { border-color: #d9b9ae; color: #75424e; border-radius: 8px; }
+.botao-ver:hover { background: #f1e2dc; }
+.sobre { background: #f1e2dc; }
+footer { background: #fffdf9; color: #806c68; }
+@media (max-width: 560px) {
+  .marca { font-size: 17px; }
+  .botao-principal { padding: 13px 16px; }
+}
+
+/* Harmonização final com a paleta rosé da administração */
+:root{--rosa:#d58b9e;--rosa-escuro:#713b50;--rosa-claro:#f8dce5;--fundo:#fff5f7;--texto:#654d5b;--suave:#8a7480;--borda:#edcbd7;--branco:#fffafd}
+body{background:var(--fundo);color:var(--texto)}
+.faixa-promocional{background:#f8e3e9;color:#d772a8}
+.botao-principal{background:#c66188!important;color:#fff!important;border:1px solid #f492ba!important;border-radius:10px!important;box-shadow:0 6px 18px #713b5026!important}
+.botao-principal:hover{background:#844353!important;color:#fff!important}
+.sobre{background:linear-gradient(135deg,#fec1e5,#fff0f4)!important}
+.sobre h2{color:#713b50!important}
+.sobre p{color:#806b78!important}
+.introducao h2,.vitrine h2{color:#713b50!important}
+.card-produto{border-color:#edcbd7!important;background:#fffafd!important}
+.botao-ver{border-color:#d99aac!important;color:#713b50!important;border-radius:10px!important}
+.botao-ver:hover{background:#f8dce5!important}

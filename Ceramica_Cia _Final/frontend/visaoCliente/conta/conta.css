@@ -1,0 +1,40 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Quicksand',sans-serif;background:#fff5f7;background-image:radial-gradient(#fcd5ce 1px,transparent 1px);background-size:24px 24px;color:#6b4d57}header{position:relative;text-align:center;padding:3rem 1rem;background:linear-gradient(135deg,#ffb5a7,#fcd5ce,#f8edeb);border-bottom:5px dashed #f7cad0}h1,h2{font-family:Fredoka,sans-serif;color:#844353}header h1{font-size:2.5rem;margin:.4rem}header p{margin:.3rem}.voltar{position:absolute;left:2rem;top:2rem;background:white;border:2px solid #fec5bb;border-radius:20px;padding:.6rem 1rem;color:#844353;text-decoration:none}main{max-width:900px;margin:2rem auto;padding:0 1rem;display:grid;gap:1.5rem}.painel{background:#fff;border:3px solid #fec5bb;border-radius:22px;padding:2rem;box-shadow:0 8px 0 #fcd5ce}.painel h2{margin-top:0}form{display:grid;gap:.8rem}label{display:grid;gap:.35rem;font-weight:700}input{width:100%;padding:.8rem;border:2px solid #fec5bb;border-radius:12px;font:inherit;color:#6b4d57}input:focus{outline:2px solid #ffb5a7}button,.acoes a{border:0;border-radius:14px;padding:.8rem 1.2rem;background:#844353;color:white;font:600 1rem Fredoka,sans-serif;cursor:pointer;text-decoration:none;text-align:center}button:hover,.acoes a:hover{background:#6b3442}.secundario{background:#b65c78}.acoes{display:flex;gap:1rem;flex-wrap:wrap}.acoes [hidden]{display:none!important}p[role=status]{min-height:1.2em;margin:0}@media(max-width:600px){.voltar{position:static;display:inline-block;margin-bottom:1rem}.painel{padding:1.2rem}}
+[hidden]{display:none!important}.acoes-conta{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}.acoes-conta a,.acoes-conta button,.voltar-painel{display:inline-block;padding:13px 20px;border:0;border-radius:12px;background:#76533b;color:#fff;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}.acoes-conta .secundario,.voltar-painel{background:#eee5db;color:#594637}#painelDados hr{border:0;border-top:1px solid #eadfd3;margin:28px 0}#painelDados form{display:grid;gap:12px}#painelDados form label{display:grid;gap:6px}#painelDados input{padding:11px;border:1px solid #d8c9b9;border-radius:8px;font:inherit}#painelDados form button{justify-self:start;padding:12px 20px;border:0;border-radius:10px;background:#76533b;color:white;font-weight:700;cursor:pointer}
+
+/* Ajustes finais: mesma paleta e botões em todas as áreas */
+header{background:linear-gradient(135deg,#ffb5a7 0%,#fcd5ce 50%,#f8edeb 100%)!important;border-bottom:5px dashed #f7cad0!important}
+.painel{border:2px solid #fec5bb!important;box-shadow:0 8px 0 #fcd5ce!important;border-radius:22px!important}
+.acoes-conta a,.acoes-conta button,.voltar-painel,.acoes a{background:#844353!important;color:#fff!important;border-radius:14px!important}
+.acoes-conta .secundario,.voltar-painel{background:#f8d8d8!important;color:#713f4b!important}
+button:hover,.acoes-conta a:hover,.acoes-conta button:hover{filter:brightness(.95)}
+
+/* Refinamento de espaçamento e padronização com a página de pagamento */
+header{background:linear-gradient(135deg,#ffb5a7,#fcd5ce 52%,#f8edeb)!important}
+.voltar{background:#fff9!important;border:1.5px solid #e8aaa1!important;color:#844353!important}
+header h1,h1,h2{color:#844353}
+.voltar{margin-bottom:16px}
+header:has(.voltar){padding-top:3.4rem}
+.painel{border-color:#fec5bb!important;box-shadow:0 8px 0 #fcd5ce!important}
+button,.acoes a,.acoes-conta a,.acoes-conta button{background:#844353!important;color:#fff!important}
+button:hover,.acoes a:hover,.acoes-conta a:hover,.acoes-conta button:hover{background:#6b3442!important}
+.voltar-painel,.acoes-conta .secundario{background:#fce8e5!important;color:#844353!important}
+#painelDados{padding-top:2rem}
+
+/* Histórico de compras */
+.descricao-pedidos{color:#806c68;line-height:1.6}
+.lista-meus-pedidos{display:grid;gap:16px;margin-top:20px}
+.pedido-cliente-card{padding:18px;border:1px solid #e8d4cc;border-radius:16px;background:#fffdf9;box-shadow:0 5px 16px #75424e0d}
+.pedido-cliente-topo,.pedido-cliente-rodape{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pedido-cliente-topo h3{margin:0;color:#75424e;font:600 1.15rem Fredoka,sans-serif}
+.pedido-status{padding:6px 11px;border-radius:20px;background:#f1e2dc;color:#75424e;font-size:.82rem;font-weight:700}
+.pedido-meta{margin:10px 0;color:#806c68;font-size:.9rem}
+.pedido-itens{padding-left:20px;color:#604c4b;line-height:1.8}
+.pedido-cliente-rodape{padding-top:12px;border-top:1px solid #eee0da;color:#806c68;font-size:.9rem}
+.pedido-cliente-rodape strong{color:#75424e;font-size:1.1rem}
+.pedidos-vazio,.pedidos-erro{padding:24px;border:1px dashed #d9b9ae;border-radius:14px;background:#fffdf9;color:#806c68;line-height:1.6}
+@media(max-width:600px){.pedido-cliente-topo,.pedido-cliente-rodape{align-items:flex-start;flex-direction:column}}
+
+/* Ações dos pedidos pendentes */
+.pedido-prazo{padding:11px 14px;border-radius:12px;background:#fff0f3;color:#844353;font-size:.88rem;line-height:1.5}
+.pedido-pagar{display:inline-flex;justify-content:center;min-width:160px;background:#a94e69!important;color:#fff!important}
+.pedido-pagar:hover{background:#844353!important}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recuperar senha | Cerâmica &amp; Cia</title>
+  <link rel="stylesheet" href="/login/login.css">
+</head>
+<body>
+  <main class="login-card">
+    <a class="marca" href="/loja">✿ CERÂMICA <b>&amp;</b> CIA</a>
+    <p class="subtitulo">Sua experiência artesanal começa aqui</p>
+    <section>
+      <h1>Recuperar senha</h1>
+      <p>Informe o e-mail cadastrado. Se houver uma conta vinculada, enviaremos um código de segurança.</p>
+      <label for="emailRecuperacao">E-mail cadastrado</label>
+      <input id="emailRecuperacao" type="email" autocomplete="email" placeholder="voce@email.com" required>
+      <button id="enviarCodigo" type="button">Enviar código</button>
+      <p id="statusEnvio" role="status" aria-live="polite"></p>
+    </section>
+    <section id="formRedefinicao" hidden>
+      <h1>Crie uma nova senha</h1>
+      <p>Digite o código enviado ao seu e-mail e escolha uma nova senha.</p>
+      <label for="codigoRecuperacao">Código de 6 dígitos</label>
+      <input id="codigoRecuperacao" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="000000">
+      <label for="senhaRecuperacao">Nova senha</label>
+      <input id="senhaRecuperacao" type="password" minlength="5" autocomplete="new-password" placeholder="Mínimo de 5 caracteres">
+      <label for="confirmarSenha">Confirme a nova senha</label>
+      <input id="confirmarSenha" type="password" minlength="5" autocomplete="new-password" placeholder="Digite novamente">
+      <button id="salvarSenhaRecuperada" type="button">Redefinir senha</button>
+    </section>
+    <p id="mensagem" role="status" aria-live="polite"></p>
+    <p class="rodape-login"><a href="/login">← Voltar ao login</a></p>
+  </main>
+  <script src="/login/recuperar-senha.js"></script>
+</body>
+</html>
